@@ -2,6 +2,8 @@
 
 An openly available collection of sub-national age and sex distributions, compiled from multiple international demographic data programs.
 
+> **Converting SPAS polygons to rasters?** See the companion [**SPAS Polygon-to-Raster Primer**](https://github.com/SPAS-Demographic/SPAS_Polygon_to_Raster_Primer), a worked R tutorial using SPAS data.
+
 ## Overview
 
 The collection consists of vector layers with population age-sex structure at sub-national administrative levels, enabling spatially explicit analysis of population composition at fine geographic scales. The data are distributed through the JRC (see [Data Access](#data-access)); this repository holds documentation only.
@@ -15,6 +17,10 @@ The SPAS collection is published by the European Commission's Joint Research Cen
 - **JRC Data Catalogue:** https://data.jrc.ec.europa.eu/dataset/37cd23da-4a31-44c4-b574-512fea196d34
 - **data.europa.eu:** https://data.europa.eu/data/datasets/37cd23da-4a31-44c4-b574-512fea196d34?locale=en
 - **DOI:** [10.2905/JRC.BC91D70](https://doi.org/10.2905/JRC.BC91D70)
+
+## Working with SPAS Data
+
+- **[SPAS Polygon-to-Raster Primer](https://github.com/SPAS-Demographic/SPAS_Polygon_to_Raster_Primer)**: an R Markdown tutorial on the structure of SPAS polygon data (administrative- and survey-based), the pitfalls of interpreting population data stored in polygons, and how to convert between polygon and raster formats in R.
 
 ## Data Format
 
